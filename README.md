@@ -22,6 +22,9 @@ TaskFlow is a responsive task management app built with React and Vite. It helps
 - Vite
 - ESLint
 
+## Screenshots
+ ![TaskFlow React Todo App](public/taskflow-screenshot.png)
+
 ## What This Project Demonstrates
 
 - Component-based React UI architecture
